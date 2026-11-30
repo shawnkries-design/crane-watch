@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-11-30T13:45:36.920002+00:00",
-  "status": "error",
+  "last_checked": "2026-11-30T15:28:44.274650+00:00",
+  "status": "ok",
   "threshold": 500,
   "radius_km": 25,
   "peak": false,
@@ -1387,9 +1387,14 @@
       "largest": 0,
       "sites": 0,
       "peak": false
+    },
+    {
+      "time": "2026-11-30T15:28:44.274650+00:00",
+      "largest": 0,
+      "sites": 0,
+      "peak": false
     }
   ],
   "last_alert_at": null,
-  "alerts_enabled": true,
-  "error": "HTTP Error 503: Service Unavailable"
+  "alerts_enabled": true
 }
