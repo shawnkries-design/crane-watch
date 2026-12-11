@@ -1,28 +1,13 @@
 {
-  "last_checked": "2026-12-11T15:53:08.763972+00:00",
+  "last_checked": "2026-12-11T17:52:55.880325+00:00",
   "status": "ok",
   "threshold": 500,
   "radius_km": 25,
   "peak": false,
-  "largest": 40,
-  "sites": 1,
-  "reports": [
-    {
-      "place": "87 Shoreline Cir, Austin US-KY 36.78385, -86.03400",
-      "count": 40,
-      "date": "2026-12-09 10:03",
-      "lat": 36.783846,
-      "lng": -86.033996,
-      "id": "S416118059"
-    }
-  ],
+  "largest": 0,
+  "sites": 0,
+  "reports": [],
   "history": [
-    {
-      "time": "2026-11-18T00:06:38.559090+00:00",
-      "largest": 1,
-      "sites": 1,
-      "peak": false
-    },
     {
       "time": "2026-11-18T01:42:02.347611+00:00",
       "largest": 1,
@@ -2031,6 +2016,12 @@
       "time": "2026-12-11T15:53:08.763972+00:00",
       "largest": 40,
       "sites": 1,
+      "peak": false
+    },
+    {
+      "time": "2026-12-11T17:52:55.880325+00:00",
+      "largest": 0,
+      "sites": 0,
       "peak": false
     }
   ],
