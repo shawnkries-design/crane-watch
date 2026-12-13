@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-13T14:38:04.671404+00:00",
-  "status": "error",
+  "last_checked": "2026-12-13T16:26:40.074330+00:00",
+  "status": "ok",
   "threshold": 500,
   "radius_km": 25,
   "peak": false,
@@ -8,12 +8,6 @@
   "sites": 0,
   "reports": [],
   "history": [
-    {
-      "time": "2026-11-19T10:25:24.290074+00:00",
-      "largest": 18,
-      "sites": 1,
-      "peak": false
-    },
     {
       "time": "2026-11-19T12:16:46.713184+00:00",
       "largest": 18,
@@ -2023,9 +2017,14 @@
       "largest": 0,
       "sites": 0,
       "peak": false
+    },
+    {
+      "time": "2026-12-13T16:26:40.074330+00:00",
+      "largest": 0,
+      "sites": 0,
+      "peak": false
     }
   ],
   "last_alert_at": null,
-  "alerts_enabled": true,
-  "error": "The read operation timed out"
+  "alerts_enabled": true
 }
