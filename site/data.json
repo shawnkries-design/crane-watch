@@ -1,19 +1,22 @@
 {
-  "last_checked": "2026-12-20T15:18:47.908736+00:00",
+  "last_checked": "2026-12-20T20:10:00.043312+00:00",
   "status": "ok",
   "threshold": 500,
   "radius_km": 25,
   "peak": false,
-  "largest": 0,
-  "sites": 0,
-  "reports": [],
-  "history": [
+  "largest": 2,
+  "sites": 1,
+  "reports": [
     {
-      "time": "2026-11-22T03:08:41.457288+00:00",
-      "largest": 0,
-      "sites": 0,
-      "peak": false
-    },
+      "place": "H Gentry Lake (restricted access; roadside viewing only)",
+      "count": 2,
+      "date": "2026-12-20 06:52",
+      "lat": 37.0262519,
+      "lng": -85.7466218,
+      "id": "S418328553"
+    }
+  ],
+  "history": [
     {
       "time": "2026-11-22T04:16:04.387812+00:00",
       "largest": 0,
@@ -2022,6 +2025,12 @@
       "time": "2026-12-20T15:18:47.908736+00:00",
       "largest": 0,
       "sites": 0,
+      "peak": false
+    },
+    {
+      "time": "2026-12-20T20:10:00.043312+00:00",
+      "largest": 2,
+      "sites": 1,
       "peak": false
     }
   ],
