@@ -1,28 +1,13 @@
 {
-  "last_checked": "2026-12-31T15:27:05.396652+00:00",
+  "last_checked": "2026-12-31T21:57:05.003875+00:00",
   "status": "ok",
   "threshold": 500,
   "radius_km": 25,
   "peak": false,
-  "largest": 18,
-  "sites": 1,
-  "reports": [
-    {
-      "place": "I-65 N, Horse Cave US-KY 37.17828, -85.95179",
-      "count": 18,
-      "date": "2026-12-29 15:35",
-      "lat": 37.178279,
-      "lng": -85.95179,
-      "id": "S420980037"
-    }
-  ],
+  "largest": 0,
+  "sites": 0,
+  "reports": [],
   "history": [
-    {
-      "time": "2026-11-24T12:19:51.936724+00:00",
-      "largest": 0,
-      "sites": 0,
-      "peak": false
-    },
     {
       "time": "2026-11-24T14:30:45.319641+00:00",
       "largest": 0,
@@ -2031,6 +2016,12 @@
       "time": "2026-12-31T15:27:05.396652+00:00",
       "largest": 18,
       "sites": 1,
+      "peak": false
+    },
+    {
+      "time": "2026-12-31T21:57:05.003875+00:00",
+      "largest": 0,
+      "sites": 0,
       "peak": false
     }
   ],
