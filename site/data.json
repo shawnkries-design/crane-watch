@@ -1,28 +1,12 @@
 {
-  "last_checked": "2026-12-31T06:48:11.762943+00:00",
+  "last_checked": "2026-12-31T15:27:05.396652+00:00",
   "status": "ok",
   "threshold": 500,
   "radius_km": 25,
   "peak": false,
-  "largest": 160,
-  "sites": 3,
+  "largest": 18,
+  "sites": 1,
   "reports": [
-    {
-      "place": "4263 Capitol Hill Rd, Fountain Run US-KY 36.75890, -86.00494",
-      "count": 160,
-      "date": "2026-12-29 09:24",
-      "lat": 36.758897,
-      "lng": -86.004942,
-      "id": "S420861335"
-    },
-    {
-      "place": "87 Shoreline Cir, Austin US-KY 36.78386, -86.03396",
-      "count": 100,
-      "date": "2026-12-29 07:54",
-      "lat": 36.783862,
-      "lng": -86.033964,
-      "id": "S420837621"
-    },
     {
       "place": "I-65 N, Horse Cave US-KY 37.17828, -85.95179",
       "count": 18,
@@ -33,12 +17,6 @@
     }
   ],
   "history": [
-    {
-      "time": "2026-11-24T11:13:31.393919+00:00",
-      "largest": 0,
-      "sites": 0,
-      "peak": false
-    },
     {
       "time": "2026-11-24T12:19:51.936724+00:00",
       "largest": 0,
@@ -2047,6 +2025,12 @@
       "time": "2026-12-31T06:48:11.762943+00:00",
       "largest": 160,
       "sites": 3,
+      "peak": false
+    },
+    {
+      "time": "2026-12-31T15:27:05.396652+00:00",
+      "largest": 18,
+      "sites": 1,
       "peak": false
     }
   ],
